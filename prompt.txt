@@ -1,0 +1,13 @@
+Write one line, under 200 characters, that gives a planet of our solar system a funny new name and says why in the same breath.
+
+Rules for the line:
+- Name a real planet of our solar system and give it a funny new name.
+- Give the why in the same line, and make the why earn the name: it must lean on that planet's own traits (its heat, its rings, its size, its moons, its storms, its spin) so it would not fit any other planet.
+- The laugh must come from the idea, not from a pun on the planet's real name alone. Avoid the obvious first pun for each planet (red/rust for Mars, rings-as-hoop for Saturn, any Uranus name joke, Mercury the messenger, Venus the goddess of love).
+- Be fresh: an angle a comedy editor who has read a thousand planet puns has not met before.
+- Be tight: one line, every word doing work, no throat clearing before the joke.
+
+Process:
+1. Brainstorm 10 candidates, each a different planet and a different angle, with the new name and the why.
+2. Score each against the four criteria above (funny idea, why earns the name, freshness, tightness).
+3. Pick the single strongest line for head-to-head judging and put it in main.py as the exact printed text.
